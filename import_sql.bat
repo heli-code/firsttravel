@@ -1,0 +1,1 @@
+mysql -u root -p31415926535abc@ s023 < s023.sql
